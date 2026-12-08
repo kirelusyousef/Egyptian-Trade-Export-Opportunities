@@ -12,6 +12,11 @@ import dependencies, evaluate export performance, identify concentrated
 supplier and destination markets, and highlight potential product-level
 trade opportunities for further investigation.
 
+
+## Instructor
+
+**Dr. Amal Mahmoud**
+
 ## Team Members
 
     No. Team Member                          Role
