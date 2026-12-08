@@ -73,6 +73,11 @@ trade opportunities for further investigation.
                           recommendations         
   -----------------------------------------------------------------------
 
+## Instructor
+
+**Dr. Amal Mahmoud**
+
+
 ## Roles & Responsibilities
 
 The project responsibilities are distributed across the team as follows:
@@ -142,25 +147,6 @@ Project files and deliverables will be added to this repository or
 linked below as they become available.
 
   ------------------------------------------------------------------------------------
-  Deliverable                         Location
-  ----------------------------------- ------------------------------------------------
-  Data Dictionary                     `data/data_dictionary.md`
-
-  Data Samples                        `data/sample/`
-
-  Data Cleaning Notebook              To be added
-
-  Exploratory Data Analysis Notebook  To be added
-
-  Statistical Analysis Notebook       To be added
-
-  SQL Scripts                         To be added
-
-  Power BI Dashboard                  To be added
-
-  Final Report                        To be added
-
-  Final Presentation                  To be added
   ------------------------------------------------------------------------------------
 
 > Large or restricted datasets should be shared through an approved
