@@ -1,0 +1,5 @@
+# Tested with: streamlit 1.67.0, plotly 7.2.0, pandas 3.0.6, numpy 2.5.4 (Python 3.12). Needs streamlit >= 1.67 for plotly_chart(height="stretch"), popover(width=), button(width=).
+streamlit>=1.67.0,<2
+pandas>=2.0
+numpy>=1.24
+plotly>=5.19   # marker.cornerradius (rounded bars)

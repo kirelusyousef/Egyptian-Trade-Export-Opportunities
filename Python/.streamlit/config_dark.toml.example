@@ -1,0 +1,8 @@
+# Optional Dark Luxury palette: copy over config.toml and run with EGY_TRADE_THEME=dark
+[theme]
+base = "dark"
+primaryColor = "#FCA311"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#14213D"
+textColor = "#FFFFFF"
+font = "sans-serif"

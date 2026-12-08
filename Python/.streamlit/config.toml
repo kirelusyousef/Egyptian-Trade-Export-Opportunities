@@ -1,0 +1,18 @@
+# Light theme (PDF-template palette). Keep in sync with _LIGHT in app.py.
+[theme]
+base = "light"
+primaryColor = "#447BA3"
+backgroundColor = "#FCFDFA"
+secondaryBackgroundColor = "#DDE2E7"
+textColor = "#001C30"
+font = "sans-serif"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

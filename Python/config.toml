@@ -1,0 +1,18 @@
+# Dark Luxury theme: Black #000000 · Deep Navy #14213D · Gold #FCA311 · White #FFFFFF · Light Gray #E5E5E5
+[theme]
+base = "dark"
+primaryColor = "#FCA311"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#14213D"
+textColor = "#FFFFFF"
+font = "sans-serif"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
